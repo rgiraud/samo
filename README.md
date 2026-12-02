@@ -1,10 +1,14 @@
 # SAMO — Superpixels from Object Segmentation
 
+![Overview of the SAMO method](samo_img.png)
+
 Official code companion to the paper:
 
 > **Superpixel Segmentation: A Long-Lasting Ill-Posed Problem**
 > Rémi Giraud, Michaël Clément — arXiv:2411.06478, 2025
 > [https://arxiv.org/abs/2411.06478](https://arxiv.org/abs/2411.06478)
+
+The full paper is available on [arXiv](https://arxiv.org/abs/2411.06478).
 
 ## Overview
 
@@ -40,6 +44,7 @@ points.
 | `utils.py` | Helpers: onehot ↔ label map, maskSLIC, object filtering, connected components, nearest-neighbor merging, label reordering. |
 | `dataset.py` | PyTorch `Dataset` loader for BSDS-style datasets (images + optional `.mat` ground truths). |
 | `requirements.txt` | Python dependencies. |
+| `samo_img.png` | Illustration of the method. |
 
 ## Installation
 
@@ -113,4 +118,6 @@ If you use this code, please cite:
 }
 ```
 
+## License
 
+This project is released under the MIT License — see [`LICENSE`](LICENSE).
