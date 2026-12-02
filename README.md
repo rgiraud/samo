@@ -6,8 +6,6 @@ Official code companion to the paper:
 > Rémi Giraud, Michaël Clément — arXiv:2411.06478, 2025
 > [https://arxiv.org/abs/2411.06478](https://arxiv.org/abs/2411.06478)
 
-The full paper is available in [`SAMO.pdf`](SAMO.pdf).
-
 ## Overview
 
 This repository contains a simple method for superpixel segmentation built on top
@@ -42,7 +40,6 @@ points.
 | `utils.py` | Helpers: onehot ↔ label map, maskSLIC, object filtering, connected components, nearest-neighbor merging, label reordering. |
 | `dataset.py` | PyTorch `Dataset` loader for BSDS-style datasets (images + optional `.mat` ground truths). |
 | `requirements.txt` | Python dependencies. |
-| `SAMO.pdf` | The paper. |
 
 ## Installation
 
@@ -116,8 +113,4 @@ If you use this code, please cite:
 }
 ```
 
-## License
 
-*(Add a license file, e.g. MIT, before publishing.)*
-# samo
-# samo
